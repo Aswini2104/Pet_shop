@@ -1,0 +1,39 @@
+.products-page{
+    min-height:100vh;
+
+    background: linear-gradient(
+        135deg,
+        #fff6fa,
+        #fffaf0,
+        #fff8f5
+    );
+
+    position: relative;
+}
+
+.products-page::before{
+    content:"🦴";
+    position:absolute;
+    top:120px;
+    left:60px;
+    font-size:70px;
+    opacity:0.08;
+}
+
+.products-page::after{
+    content:"🐾";
+    position:absolute;
+    bottom:120px;
+    right:70px;
+    font-size:80px;
+    opacity:0.08;
+}
+.section-title{
+    font-family:'Poppins',sans-serif;
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#444;
+}
