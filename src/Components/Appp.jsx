@@ -6,7 +6,7 @@ import Products from "./Products";
 import Dogs from "./Dogs";
 import Cats from "./Cats";
 import Birds from "./Birds";
-import "./App.css";
+import "./Appp.css";
 
 function App() {
   return (
