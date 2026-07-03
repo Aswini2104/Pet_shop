@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 
 import Home from "./Components/Home";
 import Pets from "./Components/Pets";
+import Contact from "./Components/Contact";
 import Products from "./Components/Products";
 import Dogs from "./Components/Dogs";
 import Cats from "./Components/Cats";
@@ -43,6 +44,10 @@ function App() {
           <Link className="nav-link" to="/products">Products</Link>
         </li>
 
+        <li className="nav-item">
+          <Link className="nav-link" to="/contact">Contact</Link>
+        </li>
+
       </ul>
 
     </div>
@@ -56,6 +61,7 @@ function App() {
         <Route path="/dogs" element={<Dogs />} />
         <Route path="/cats" element={<Cats />} />
         <Route path="/birds" element={<Birds />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </BrowserRouter>
   );
