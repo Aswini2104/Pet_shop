@@ -1,15 +1,15 @@
-import d1 from "./Dogproducts/dogbed.jpg";
-import d2 from "./Dogproducts/dogcollar.jpg";
-import d3 from "./Dogproducts/dogfood.jpg";
-import d4 from "./Dogproducts/dogleash.jpg";
-import d5 from "./Dogproducts/dogtoy.jpg";
+import d1 from "./DogProducts/dogbed.jpg";
+import d2 from "./DogProducts/dogcollar.jpg";
+import d3 from "./DogProducts/dogfood.jpg";
+import d4 from "./DogProducts/dogleash.jpg";
+import d5 from "./DogProducts/dogtoy.jpg";
 
-import c1 from "./Catproducts/catbed.jpg";
-import c2 from "./Catproducts/catfood.jpg";
-import c3 from "./Catproducts/cattoy.jpg";
+import c1 from "./CatProducts/catbed.jpg";
+import c2 from "./CatProducts/catfood.jpg";
+import c3 from "./CatProducts/cattoy.jpg";
 
-import b1 from "./Birdproducts/birdcage.jpg";
-import b2 from "./Birdproducts/birdfood.jpg";
+import b1 from "./BirdProducts/birdcage.jpg";
+import b2 from "./BirdProducts/birdfood.jpg";
 import "./Products.css";
 
 function Products() {
