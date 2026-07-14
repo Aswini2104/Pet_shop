@@ -112,7 +112,7 @@ function Home() {
         adoption journey today!
       </p>
 
-      <Link to="/pets">
+      <Link to="/Pets">
 
         <button className="shop-btn">
 
